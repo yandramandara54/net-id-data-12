@@ -1,0 +1,37 @@
+{
+  "title": "No Rules Rules",
+  "description": "",
+  "tags": [],
+  "sourceFile": "No Rules Rules.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "No Rules Rules.Indonesian.srt",
+      "cues": 1423,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "No Rules Rules.Indonesian [Original] (forced).srt",
+      "cues": 53,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "No Rules Rules.English.srt",
+      "cues": 1316,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T13:21:06Z"
+}
